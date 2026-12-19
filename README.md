@@ -1,8 +1,15 @@
-testing readme
+Readme
+
+NTNU
+TMA4320 - Introduction to scientific computing
+
+Project 3
+Superconductors and the energy of the Fermi gap.
+
+English
+In this project, we 
 
 
-Fra oppgaven teksten i prosjektbeskrivelsen
-Bruk markdown og hashtag for a markere starten på oppgaver og deloppgaver (## Exercise 1, ###1a ).
 
 
 The density of
