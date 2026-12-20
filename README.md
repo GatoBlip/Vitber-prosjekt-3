@@ -1,13 +1,15 @@
 Readme
 
+Authors: Erik Haddon, Johannes Strømberg, Herman Halvorsen Berggreen
+
 NTNU
 TMA4320 - Introduction to scientific computing
 
 Project 3
-Superconductors and the energy of the Fermi gap.
+Using numerical methods model current between two superconductors of different phase. 
 
-English
-In this project, we 
+This project is done in Norwegian.
+Commentaries and code is written with norwegian words, so the rest of the description will be in Norwegian.
 
 
 
